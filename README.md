@@ -6,14 +6,7 @@ Convert regular photos into cartoon-style images using machine learning / image 
 
 This project takes an input image and transforms it into a cartoon-style version using a combination of image processing techniques (edge detection, bilateral filtering, color quantization) and/or a machine learning model. It's implemented as a Jupyter Notebook for easy experimentation and visualization.
 
-## 🖼️ Example
 
-| Original | Cartoonized |
-|----------|-------------|
-| *(add your before image here)* | *(add your after image here)* |
-
-> Tip: add sample images to an `images/` folder and reference them here, e.g.
-> `![before](images/before.jpg)` and `![after](images/after.jpg)`
 
 ## ⚙️ How It Works
 
